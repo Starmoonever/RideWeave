@@ -1,0 +1,7 @@
+{
+  "default_project": "xiaotang2",
+  "projects": {
+    "xiaotang": "../../algorithms/baseline",
+    "xiaotang2": "../../algorithms/current"
+  }
+}

@@ -1,0 +1,12 @@
+# Direct dependencies from the locally tested Python 3.14.5 environment.
+# Install in a fresh virtual environment with: python -m pip install -r requirements.txt
+fastapi==0.141.1
+uvicorn==0.53.0
+pydantic==2.13.5
+numpy==2.5.3
+PuLP==3.3.2
+PyMySQL==1.2.0
+redis==8.1.0
+DBUtils==3.2.0
+requests==2.34.2
+h3==4.5.0

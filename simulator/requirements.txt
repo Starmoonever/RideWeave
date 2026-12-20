@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic>=2
+requests
+numpy
+PuLP
+PyMySQL
+redis
+DBUtils
+h3

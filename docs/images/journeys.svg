@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" font-family="system-ui,sans-serif" fill="#18344b"><title>两辆车的 24 笔订单，从匹配到下车</title><rect width="960" height="536" rx="16" fill="#f5f8fb"/>
+<text x="30" y="40" font-size="22" font-weight="700">RideWeave   /   订单时间线</text>
+<rect x="563" y="28" width="19" height="10" rx="3" fill="#b6c6d7"/>
+<text x="589" y="39" font-size="13" >匹配后候车</text>
+<rect x="689" y="28" width="19" height="10" rx="3" fill="#008677"/>
+<text x="715" y="39" font-size="13" >1 号车乘车</text>
+<rect x="815" y="28" width="19" height="10" rx="3" fill="#4562bb"/>
+<text x="841" y="39" font-size="13" >2 号车乘车</text>
+<text x="112" y="75" font-size="13" text-anchor="middle">08:00</text>
+<path d="M112 86V514" stroke="#d9e1eb"/>
+<text x="247" y="75" font-size="13" text-anchor="middle">08:05</text>
+<path d="M247 86V514" stroke="#d9e1eb"/>
+<text x="382" y="75" font-size="13" text-anchor="middle">08:10</text>
+<path d="M382 86V514" stroke="#d9e1eb"/>
+<text x="517" y="75" font-size="13" text-anchor="middle">08:15</text>
+<path d="M517 86V514" stroke="#d9e1eb"/>
+<text x="652" y="75" font-size="13" text-anchor="middle">08:20</text>
+<path d="M652 86V514" stroke="#d9e1eb"/>
+<text x="787" y="75" font-size="13" text-anchor="middle">08:25</text>
+<path d="M787 86V514" stroke="#d9e1eb"/>
+<text x="922" y="75" font-size="13" text-anchor="middle">08:30</text>
+<path d="M922 86V514" stroke="#d9e1eb"/>
+<text x="30" y="75" font-size="13" >订单号</text>
+<text x="49" y="102" font-size="12" >#01</text>
+<rect x="132.10" y="93" width="0.00" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="132.10" y="93" width="139.85" height="10" rx="2" fill="#008677"/>
+<text x="49" y="119" font-size="12" >#09</text>
+<rect x="160.74" y="110" width="44.55" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="205.29" y="110" width="66.66" height="10" rx="2" fill="#008677"/>
+<text x="49" y="136" font-size="12" >#15</text>
+<rect x="165.04" y="127" width="40.25" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="205.29" y="127" width="103.48" height="10" rx="2" fill="#008677"/>
+<text x="49" y="153" font-size="12" >#16</text>
+<rect x="239.33" y="144" width="136.10" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="375.43" y="144" width="43.35" height="10" rx="2" fill="#008677"/>
+<text x="49" y="170" font-size="12" >#03</text>
+<rect x="156.60" y="161" width="218.84" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="375.43" y="161" width="80.16" height="10" rx="2" fill="#008677"/>
+<text x="49" y="187" font-size="12" >#11</text>
+<rect x="208.62" y="178" width="166.81" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="375.43" y="178" width="80.16" height="10" rx="2" fill="#008677"/>
+<text x="49" y="204" font-size="12" >#05</text>
+<rect x="168.23" y="195" width="207.20" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="375.43" y="195" width="123.51" height="10" rx="2" fill="#008677"/>
+<text x="49" y="221" font-size="12" >#12</text>
+<rect x="273.06" y="212" width="262.70" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="535.76" y="212" width="43.35" height="10" rx="2" fill="#008677"/>
+<text x="49" y="238" font-size="12" >#13</text>
+<rect x="291.31" y="229" width="244.45" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="535.76" y="229" width="80.16" height="10" rx="2" fill="#008677"/>
+<text x="49" y="255" font-size="12" >#14</text>
+<rect x="301.30" y="246" width="234.46" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="535.76" y="246" width="80.16" height="10" rx="2" fill="#008677"/>
+<text x="49" y="285" font-size="12" >#07</text>
+<rect x="150.92" y="276" width="46.64" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="197.56" y="276" width="80.16" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="302" font-size="12" >#17</text>
+<rect x="152.83" y="293" width="44.73" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="197.56" y="293" width="116.98" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="319" font-size="12" >#20</text>
+<rect x="163.14" y="310" width="34.42" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="197.56" y="310" width="116.98" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="336" font-size="12" >#10</text>
+<rect x="153.37" y="327" width="81.00" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="234.37" y="327" width="80.16" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="353" font-size="12" >#22</text>
+<rect x="258.67" y="344" width="122.53" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="381.20" y="344" width="153.80" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="370" font-size="12" >#21</text>
+<rect x="381.72" y="361" width="12.98" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="394.70" y="361" width="96.96" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="387" font-size="12" >#02</text>
+<rect x="197.34" y="378" width="234.17" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="431.52" y="378" width="140.30" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="404" font-size="12" >#18</text>
+<rect x="237.91" y="395" width="193.60" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="431.52" y="395" width="140.30" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="421" font-size="12" >#08</text>
+<rect x="245.41" y="412" width="393.07" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="638.48" y="412" width="60.14" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="438" font-size="12" >#23</text>
+<rect x="328.84" y="429" width="309.65" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="638.48" y="429" width="60.14" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="455" font-size="12" >#24</text>
+<rect x="331.16" y="446" width="307.32" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="638.48" y="446" width="60.14" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="472" font-size="12" >#06</text>
+<rect x="367.10" y="463" width="271.39" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="638.48" y="463" width="103.48" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="489" font-size="12" >#19</text>
+<rect x="343.93" y="480" width="294.55" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="638.48" y="480" width="140.30" height="10" rx="2" fill="#4562bb"/>
+<text x="49" y="506" font-size="12" >#04</text>
+<rect x="379.59" y="497" width="465.85" height="10" rx="2" fill="#b6c6d7"/>
+<rect x="845.44" y="497" width="60.14" height="10" rx="2" fill="#4562bb"/>
+</svg>

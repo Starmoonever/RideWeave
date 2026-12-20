@@ -1,0 +1,15 @@
+# 仅在接入自有业务服务时填写完整 URL
+BASE_URL = ""
+API_SERVICE_URL = ""
+AUTH_URL = ""
+MYSQL_HOST = "127.0.0.1"
+MYSQL_PORT = 3306
+MYSQL_DB = "bus"
+MYSQL_USER = ""
+MYSQL_PASSWORD = ""
+REDIS_HOST = "127.0.0.1"
+REDIS_PORT = 6379
+REDIS_PASSWORD = ""
+GAODE_API_KEY = ""
+GAODE_SECURITY_KEY = ""
+AUTH_CREDENTIALS = {"userName": "", "password": ""}

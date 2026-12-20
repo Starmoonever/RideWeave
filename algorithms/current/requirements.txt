@@ -1,0 +1,11 @@
+# Runtime versions aligned with production xiaotang2 / 68110dc (Python 3.10.19).
+dbutils==3.1.2
+fastapi==0.135.1
+h3==4.4.2
+numpy==1.26.4
+pulp==3.3.0
+pydantic==2.12.5
+pymysql==1.1.2
+redis==7.2.1
+requests==2.32.5
+uvicorn==0.41.0

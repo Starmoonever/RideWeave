@@ -1,0 +1,15 @@
+{
+  "id": 201,
+  "order_type": 1,
+  "order_channel": 3,
+  "boarding_station_id": 2,
+  "get_off_station_id": 3,
+  "passengers_number": 2,
+  "destination": "117.03,39.0",
+  "fence_id": 9,
+  "car_id": 1,
+  "carry_id": 7,
+  "dispatch_id": 81,
+  "order_status": 1,
+  "status": 0
+}
