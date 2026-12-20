@@ -6,6 +6,12 @@
 
 **Python 3.10 · FastAPI · NumPy · PuLP / CBC · Leaflet**
 
+## 仿真回放
+
+![仿真页面实拍，展示两辆车的位置、行驶轨迹、回放时间轴和订单状态](docs/images/simulation.jpg)
+
+回放到 **08:11:06** 时，24 单中有 7 单已完成，6 单乘客已上车，另有 11 单已分配、等待上车。图中的数字是车号。演示使用合成订单和六站简化路网，轨迹按模拟路段绘制。底图来自 [© OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。
+
 ## 一次早高峰模拟
 
 6 个站点，2 辆车，每车限载 6 人。24 笔订单在前 10 分钟内陆续到达。下图按车辆和上车时间排列，同一辆车的彩色条段重叠，表示这些订单共享了一段行程。
@@ -53,7 +59,7 @@ uv run python scripts/dev.py simulator
 uv run python scripts/dev.py test all
 ```
 
-打开 [本地仿真页面](http://127.0.0.1:8765)，导入上一步生成的 `scenario.json`，选择算法并运行。网页底图使用 OpenStreetMap，加载底图需要联网。
+在浏览器中打开终端显示的本机地址，导入上一步生成的 `scenario.json`，选择算法并运行。网页底图使用 OpenStreetMap，加载底图需要联网。
 
 ### 接入自有服务
 
